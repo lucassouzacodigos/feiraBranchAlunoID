@@ -1,0 +1,104 @@
+@import './index.css';
+
+
+
+.conteudoContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: var(--branco);
+    width: 70%;
+    height: 90dvh;
+}
+
+
+.containerDaLista{
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    height: 80%;
+    width: 100%;
+}
+
+.genderIcon{
+    background-color: lightblue;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    width: 36px;
+}
+
+.genderIcon img{
+
+    width: 32px;
+    height: 32px;
+}
+
+.linhaIndividual{
+    /* background-color: green; */
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    padding: 5px;
+    border: 1px solid black;
+    display: flex;
+    height: 50px;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    margin-bottom: 5px;
+    transition: all 0.5s ease;
+}
+
+
+
+
+.linhaEmFoco{
+    align-items: start;
+    background-color: white;
+    align-items: center;
+    height: 120px;
+}
+
+.presenteIcon{
+    height: 24px;
+    width: 24px;
+    margin-left: 5%;
+}
+
+.badges{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.badgeIconContainer{
+    background: linear-gradient(to top right, #b8e8f577, transparent, #2e677e80,#57cfff85);
+    border-radius: 50px;
+    margin: 5px;
+    min-width: 70px;
+}
+
+.badgeIcon{
+    padding: 2px;
+    height: 30px;
+    width: auto;
+}
+
+.fotoPerfil{
+    margin: 5px;
+    height: 200px;
+    width: 200px;
+    max-width: 200px;
+    min-width: 200px;
+    border-radius: 15px;
+    border: 5px solid black;
+    object-fit: cover;
+}
+
+
+
